@@ -1,0 +1,17 @@
+.expensive{
+    color :red;
+}
+.cheap{
+    color:green;
+}
+.product-item {
+  max-width: 400px; 
+  margin: 0 auto; 
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  text-align: center; 
+}
+.center-heading {
+  text-align: center;
+}

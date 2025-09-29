@@ -1,0 +1,71 @@
+.center-heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #333;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  min-height: 100vh;       
+  background-color: #f4f4f9; 
+}
+
+/* Student box */
+.student-container {
+  text-align: center;
+  color: red;
+  background-color: var(--card-bg);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(20, 29, 42, 0.08);
+  border: 1px solid var(--border-color);
+  width: 100%;
+  max-width: 550px;
+  margin: auto; 
+}
+
+.student-container p {
+  text-align: center;
+  font-size: 15px;
+  color: var(--text-light);
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.student-container ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.student-container li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 12px;
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+.student-container li:hover {
+  transform: translateY(-4px) scale(1.02);
+  background-color: #f9faff;
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.1);
+}
+
+.student-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.student-info .student-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
